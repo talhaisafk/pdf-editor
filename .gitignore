@@ -1,0 +1,4 @@
+mac-app/PDF Editor.app/
+node_modules/
+.DS_Store
+*.pdf
